@@ -1,0 +1,12 @@
+import type { Tenant } from "@/types/tenant";
+
+export const tenants: Tenant[] = [
+  { id: "tnt_01", firstName: "Ayesha", lastName: "Khan", email: "ayesha.khan@mail.de", phone: "+49 151 2345 6701", birthDate: "1996-04-12", nationality: "Pakistani", previousAddress: "Lindenstraße 4, 10115 Berlin", status: "ACTIVE", notes: null, createdAt: "2025-02-20T09:00:00.000Z" },
+  { id: "tnt_02", firstName: "Bilal", lastName: "Ahmed", email: "bilal.ahmed@mail.de", phone: "+49 151 2345 6702", birthDate: "1994-09-03", nationality: "Pakistani", previousAddress: "Studentenwohnheim Grindel, Grindelallee 9, 20146 Hamburg", status: "ACTIVE", notes: "Prefers WhatsApp", createdAt: "2025-03-25T09:00:00.000Z" },
+  { id: "tnt_03", firstName: "Sara", lastName: "Weber", email: "sara.weber@mail.de", phone: "+49 160 1112 2233", birthDate: "1990-01-28", nationality: "German", previousAddress: "Mühlenweg 18, 21029 Hamburg", status: "ACTIVE", notes: null, createdAt: "2024-06-01T09:00:00.000Z" },
+  { id: "tnt_04", firstName: "Omar", lastName: "Haddad", email: "omar.haddad@mail.de", phone: null, birthDate: "1998-11-15", nationality: "Syrian", previousAddress: null, status: "ACTIVE", notes: "New residence permit requested", createdAt: "2025-01-10T09:00:00.000Z" },
+  { id: "tnt_05", firstName: "Lena", lastName: "Fischer", email: "lena.fischer@mail.de", phone: "+49 176 5550 1234", birthDate: "2000-07-07", nationality: "German", previousAddress: "Am Markt 2, 28195 Bremen", status: "ACTIVE", notes: null, createdAt: "2026-11-25T09:00:00.000Z" },
+  { id: "tnt_06", firstName: "Jonas", lastName: "Müller", email: "jonas.mueller@mail.de", phone: "+49 170 9876 5432", birthDate: "1988-02-19", nationality: "German", previousAddress: "Schillerstraße 21, 80336 München", status: "FORMER", notes: "Moved out 30.06.2026. Address is his new one for the Kaution refund.", createdAt: "2022-08-01T09:00:00.000Z" },
+  { id: "tnt_07", firstName: "Priya", lastName: "Sharma", email: "priya.sharma@mail.de", phone: "+49 152 4444 1010", birthDate: "1999-05-21", nationality: "Indian", previousAddress: "Hauptstraße 50, 69117 Heidelberg", status: "APPLICANT", notes: "Viewing on 18.12", createdAt: "2026-12-08T09:00:00.000Z" },
+  { id: "tnt_08", firstName: "Marco", lastName: "Rossi", email: null, phone: "+49 157 3030 2020", birthDate: null, nationality: "Italian", previousAddress: null, status: "REJECTED", notes: null, createdAt: "2026-10-02T09:00:00.000Z" },
+];
