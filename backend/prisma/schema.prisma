@@ -1,0 +1,32 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum TenantStatus {
+  APPLICANT
+  ACTIVE
+  FORMER
+  REJECTED
+}
+
+model Tenant {
+  id              String       @id @default(cuid())
+  firstName       String
+  lastName        String
+  email           String?
+  phone           String?
+  birthDate       DateTime?    @db.Date
+  nationality     String?
+  previousAddress String?
+  status          TenantStatus @default(APPLICANT)
+  notes           String?
+  createdAt       DateTime     @default(now())
+  updatedAt       DateTime     @updatedAt
+
+  @@index([lastName, firstName])
+}

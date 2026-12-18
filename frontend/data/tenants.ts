@@ -1,7 +1,7 @@
 import type { Tenant } from "@/types/tenant";
 
 export const tenants: Tenant[] = [
-  { id: "tnt_01", firstName: "Ayesha", lastName: "Khan", email: "ayesha.khan@mail.de", phone: "+49 151 2345 6701", birthDate: "1996-04-12", nationality: "Pakistani", previousAddress: "Lindenstraße 4, 10115 Berlin", status: "ACTIVE", notes: null, createdAt: "2025-02-20T09:00:00.000Z" },
+  { id: "tnt_01", firstName: "Ayesha", lastName: "Fatima", email: "ayesha.khan@mail.de", phone: "+49 151 2345 6701", birthDate: "1996-04-12", nationality: "Pakistani", previousAddress: "Lindenstraße 4, 10115 Berlin", status: "ACTIVE", notes: null, createdAt: "2025-02-20T09:00:00.000Z" },
   { id: "tnt_02", firstName: "Bilal", lastName: "Ahmed", email: "bilal.ahmed@mail.de", phone: "+49 151 2345 6702", birthDate: "1994-09-03", nationality: "Pakistani", previousAddress: "Studentenwohnheim Grindel, Grindelallee 9, 20146 Hamburg", status: "ACTIVE", notes: "Prefers WhatsApp", createdAt: "2025-03-25T09:00:00.000Z" },
   { id: "tnt_03", firstName: "Sara", lastName: "Weber", email: "sara.weber@mail.de", phone: "+49 160 1112 2233", birthDate: "1990-01-28", nationality: "German", previousAddress: "Mühlenweg 18, 21029 Hamburg", status: "ACTIVE", notes: null, createdAt: "2024-06-01T09:00:00.000Z" },
   { id: "tnt_04", firstName: "Omar", lastName: "Haddad", email: "omar.haddad@mail.de", phone: null, birthDate: "1998-11-15", nationality: "Syrian", previousAddress: null, status: "ACTIVE", notes: "New residence permit requested", createdAt: "2025-01-10T09:00:00.000Z" },

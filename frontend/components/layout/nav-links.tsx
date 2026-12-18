@@ -42,7 +42,7 @@ const navItems = [
 ];
 
 export const NavLinks = ({ onNavigate }: NavLinksProps) => {     
-  const pathname = usePathname();
+  const pathname = usePathname() ?? "/";
 
 return (
      <nav className="flex gap-1 flex-col">
